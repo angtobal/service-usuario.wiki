@@ -1,6 +1,7 @@
 Microservicio service-usuario wiki!
 
 * Registro de usuario:
+
 **URL:** http://localhost:9001/usuario/registro
 **Datos(ejemplo) :**
     1.  IMEI= 352474073297633/22
